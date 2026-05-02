@@ -23,7 +23,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
-GROQ_API_KEY = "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"
+GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
 GROQ_MODEL   = "llama-3.1-8b-instant"   # fast, free, high quality
 
 try:
